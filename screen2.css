@@ -1,0 +1,63 @@
+.cont{
+    background-color: brown;
+    clip-path:polygon( 
+        0 0,
+        100% 0,
+        100% 85%,
+        93% 100%,
+        0 100%
+    )
+}
+.head {
+    display: flex;
+}
+.heading {
+    font-size:8vw;
+}
+.heading1 {
+    font-size: 4vw;
+}
+.para,.para1 {
+    font-size: 140%;
+}
+.heading2 {
+    font-size: 160%;
+}
+.ipsium {
+    color: brown;
+}
+.ipsium1 {
+    color: brown;
+}
+.cont1 {
+    font-size:300% ;
+    padding-left: 8%;
+    background-color: brown;
+    clip-path:polygon( 
+        0 0,
+        100% 0,
+        100% 65%,
+        91% 100%,
+        0 100%
+    )
+}
+.row {
+    padding-left: 5%;
+    padding-right: 8%;
+}
+@media (max-width:800px) {
+    .ipsium {
+        margin-left: 20%;
+    }
+    .ipsium1 {
+        margin-left: 2%;
+    }
+}
+@media (min-width:801px) and (max-width:900px){
+    .ipsium {
+        margin-left: 30%;
+    }
+    .ipsium1 {
+        margin-left: 30%;
+    }
+}
